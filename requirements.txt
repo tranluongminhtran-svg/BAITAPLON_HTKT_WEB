@@ -1,0 +1,23 @@
+# streamlit
+# pandas
+# openpyxl
+# # numpy
+# # pillow
+# streamlit-option-menu
+# streamlit-js-eval
+# xlsxwriter
+# matplotlib
+# seaborn
+# plotly
+
+
+streamlit
+pandas
+openpyxl
+plotly
+matplotlib
+seaborn
+streamlit-option-menu
+Pillow
+xlsxwriter
+#  pip install -r requirements.txt
